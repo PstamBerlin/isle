@@ -88,3 +88,5 @@ footer p{margin:6px 0}
 @media (hover:none){#hover-hint{display:none}}
 
 a{transition:color var(--dur-2) var(--ease)}
+
+a.btn{text-decoration:none}
