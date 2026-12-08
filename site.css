@@ -90,3 +90,16 @@ footer p{margin:6px 0}
 a{transition:color var(--dur-2) var(--ease)}
 
 a.btn{text-decoration:none}
+
+/* G2 corners: soft squircle (Chrome 139+; other browsers keep plain rounding) */
+:root{--g2:1.35}
+.btn.primary small,
+.i.big,
+.swatch,
+#cardpill,
+.mini,
+.mini i,
+.share,
+.code code,
+.grid article,
+.private{corner-shape:superellipse(var(--g2))}
